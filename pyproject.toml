@@ -1,0 +1,21 @@
+[project]
+name = "dsp-final-coursework"
+version = "0.1.0"
+description = "Coursework using MTG sms-tools and materials"
+dependencies = [
+    "essentia>=2.1b6.dev1389",
+    "jupyter>=1.1.1",
+    "sms-tools",
+    "soundfile>=0.13.1",
+]
+
+[tool.uv]
+dev-dependencies = ["jupyter"]
+
+[tool.uv.workspace]
+members = [
+    "sms-tools",
+]
+
+[tool.uv.sources]
+sms-tools = { workspace = true }
